@@ -1,0 +1,14 @@
+name: test-bot
+version: 0.1.0
+description: "Creative operations bot — Discord DM companion for image, music, and video generation"
+author: SouthpawIN
+license: MIT
+hermes_requires: ">=0.12.0"
+env_requires:
+  - name: DISCORD_BOT_TOKEN
+    description: "Discord bot token"
+    required: false
+distribution_owned:
+  - SOUL.md
+  - config.yaml
+  - skills/
